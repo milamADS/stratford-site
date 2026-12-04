@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pitch Rehearsal — Private</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0d10;--panel:#121519;--panel2:#161a1f;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.13);--ink:#eef1f4;--ink2:#c3cad2;--muted:#7f8a96;--gold:#c9a24b;--gold2:#d9bd79;--blue:#6ea8d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:60px}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 26px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:20}
+.logo{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:700;letter-spacing:.11em}.logo .d{color:var(--gold)}
+.priv{font-size:10px;color:#c96b5f;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(201,107,95,.35);border-radius:5px;padding:4px 9px}
+.cover{padding:34px 26px 24px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#101317,var(--bg))}
+.cover .k{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:11px}
+.cover h1{font-family:'Cormorant Garamond',serif;font-size:31px;font-weight:700;line-height:1.1}
+.cover p{color:var(--muted);font-size:13px;margin-top:7px;max-width:640px}
+.wrap{max-width:760px;margin:0 auto;padding:24px 26px}
+.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.tab{font-size:12.5px;letter-spacing:.04em;padding:9px 15px;border:1px solid var(--line2);border-radius:20px;color:var(--ink2);cursor:pointer;background:var(--panel);user-select:none}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:500}
+.person{display:none}.person.on{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:18px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:10px;padding:13px 17px;border-bottom:1px solid var(--line);background:var(--panel2)}
+.badge{font-size:10px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:5px}
+.sell{background:rgba(201,162,75,.16);color:var(--gold2)}.raise{background:rgba(110,168,216,.16);color:var(--blue)}
+.ch h3{font-size:14px;font-weight:600}
+.cb{padding:17px}
+.pitch{font-size:16px;line-height:1.72;color:var(--ink);font-weight:300}
+.pitch b{color:var(--gold2);font-weight:600}
+.hint{margin-top:13px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.hint b{color:var(--ink2)}
+.rulecard{border:1px solid var(--line2);border-left:3px solid var(--gold);border-radius:9px;padding:15px 18px;background:var(--panel);margin-top:4px}
+.rulecard .l{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:7px}
+.rulecard p{font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--ink);line-height:1.45}
+.foot{text-align:center;color:var(--muted);font-size:11px;padding:22px}
+</style></head>
+<body>
+<div class="bar"><div class="logo">Rehearsal<span class="d">.</span></div><div class="priv">Private</div></div>
+<div class="cover">
+  <div class="k">Poppop's Assignment &middot; Clean in 1 Week</div>
+  <h1>Pitch Rehearsal</h1>
+  <p>Ethan (Stratford) &amp; Preston (ATX Prints). Two pitches each: SELL (what I do for you) + RAISE (why investing makes you money). Read, then say it OUT LOUD till it's yours.</p>
+</div>
+<div class="wrap">
+  <div class="tabs">
+    <div class="tab on" onclick="pick(0)">🏔️ Ethan — Stratford</div>
+    <div class="tab" onclick="pick(1)">🖨️ Preston — ATX Prints</div>
+  </div>
+
+  <div class="person on" id="p0">
+    <div class="card"><div class="ch"><span class="badge sell">Sell · to clients</span><h3>Stratford — Selling Services</h3></div><div class="cb">
+      <div class="pitch">"I run Stratford Advertisements — we build <b>exclusive buyer pipelines</b> for luxury real estate. Most agents pay the portals for leads that five other agents also get. We do the opposite: targeted Facebook and Instagram campaigns that find qualified, high-net-worth buyers, capture their interest, and route them <b>only to you</b> — tracked end to end. You keep full control of your budget; we run the engine. Right now I'm doing the <b>pre-launch marketing for White Rocks</b>, the UMG branded residence here in Austin. If you want your own pipeline instead of shared leads, that's what we build."</div>
+      <div class="hint"><b>Target their pain:</b> shared/recycled leads. <b>End with:</b> "Worth a quick look?"</div>
+    </div></div>
+    <div class="card"><div class="ch"><span class="badge raise">Raise · to investors</span><h3>Stratford — Raising Capital</h3></div><div class="cb">
+      <div class="pitch">"Stratford is a Meta advertising agency built for one of the <b>most lucrative niches</b> there is — luxury real estate and developments, where a single closed deal is worth six or seven figures to the client, so they'll happily pay premium management fees. We charge <b>recurring monthly fees</b> separate from ad spend — predictable, compounding revenue. We're already into the pre-launch marketing for <b>White Rocks, a $2 billion UMG development</b> — our flagship case study and referral engine into an entire network of developers and brokers. High margins, premium niche, referral-driven growth. I'm building the agency that <b>owns</b> luxury real estate advertising."</div>
+      <div class="hint"><b>Target what they want:</b> returns. Tie to numbers (recurring revenue, margins, the flagship). <b>End with:</b> "I'd love to show you the model."</div>
+    </div></div>
+  </div>
+
+  <div class="person" id="p1">
+    <div class="card"><div class="ch"><span class="badge sell">Sell · to customers</span><h3>ATX Prints — Selling Products</h3></div><div class="cb">
+      <div class="pitch">"ATX Prints is a <b>3D-printing company</b> making custom parts and products right here in Austin. Need a part you can't find anymore? A custom product, a replacement piece, a one-off design? <b>We print it</b> — fast, local, made to order. No minimums, no overseas wait. If you can imagine it, or you need it replaced, we make it real."</div>
+      <div class="hint"><b>Target their need:</b> can't-find-it / custom. <b>End with:</b> "What do you need made?"</div>
+    </div></div>
+    <div class="card"><div class="ch"><span class="badge raise">Raise · to investors</span><h3>ATX Prints — Raising Capital</h3></div><div class="cb">
+      <div class="pitch">"ATX Prints is a local 3D-printing business with <b>almost no overhead and high margins</b> — we turn a spool of material and a design file into a custom product people pay a premium for. The market's huge and growing: custom parts, replacements, niche products, small-batch manufacturing — all with <b>near-zero inventory risk</b> because we print on demand. We're Austin-based with a storefront already up. Capital lets us <b>add printers, scale output, and run ads</b> to drive volume. A lean, scalable maker business with real demand and room to grow."</div>
+      <div class="hint"><b>Target returns:</b> margins, low overhead, scalability. <b>End with:</b> "Happy to walk you through the numbers."</div>
+    </div></div>
+  </div>
+
+  <div class="rulecard"><div class="l">The One Thing</div><p>A SELL pitch makes them want the service. A RAISE pitch makes them want a piece of the company. Same confidence — different target. Know which room you're in, and point the pitch at what THEY care about.</p></div>
+</div>
+<div class="foot">Private &middot; Pitch Rehearsal &middot; Ethan &amp; Preston</div>
+<script>
+function pick(i){document.querySelectorAll('.tab').forEach((t,x)=>t.classList.toggle('on',x===i));document.querySelectorAll('.person').forEach((p,x)=>p.classList.toggle('on',x===i));}
+</script>
+</body></html>
