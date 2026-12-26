@@ -1,242 +1,306 @@
 <!doctype html>
-<html lang='en'>
+<html lang="en">
 <head>
-<meta charset='utf-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1'>
-<meta name='robots' content='noindex,nofollow'>
-<meta name='referrer' content='no-referrer'>
-<meta name='theme-color' content='#101113'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#101113">
 <title>Facebook setup | Stratford</title>
-<meta name='description' content='Open your Facebook Pages and get the next step for your business. You keep control of your accounts.'>
+<meta name="description" content="Find your Facebook Page, set up your business in Meta or give Stratford ad access. Choose just the task you need.">
 <style>
 *{box-sizing:border-box}
-:root{color-scheme:dark;--ink:#faf8f3;--soft:#c1c1bd;--muted:#a5a7a7;--gold:#dfc089;--line:#35373a;--serif:'Cormorant Garamond',Georgia,serif}
-body{margin:0;background:#101113;color:var(--ink);font:400 16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
-main{width:min(100%,652px);padding:clamp(16px,5vw,40px) clamp(18px,5.5vw,32px);margin:auto}
-header,.meta,.row,.open,.choice,.identity{display:flex;align-items:center;justify-content:space-between;gap:12px}
-header{padding:0 0 clamp(22px,5vw,36px)}
-.brand{font:600 19px var(--serif);letter-spacing:.12em;text-transform:uppercase}
-.brand span,.meta,.arrow,a{color:var(--gold)}
-.label,h2,.meta{font:600 11px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:.14em}
-.label,h2,.meta span:last-child{color:var(--soft)}
-.track{display:flex;gap:5px;margin-bottom:20px}
-.track span{height:2px;flex:1;background:var(--line)}
-.track .filled{background:var(--gold)}
-h1{font:400 clamp(32px,7vw,46px)/1.06 var(--serif);letter-spacing:-.035em;margin:16px 0 12px;text-wrap:balance}
+:root{color-scheme:dark;--ink:#faf8f3;--soft:#c9c9c3;--muted:#acafaf;--gold:#dfc089;--line:#393b3c;--serif:Georgia,'Times New Roman',serif}
+body{margin:0;background:#101113;color:var(--ink);font:400 16px/1.48 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:660px;margin:auto;padding:clamp(20px,5vw,48px) clamp(18px,5vw,34px) 42px}
+header,.top,.open,.choice,.identity,.links{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.brand{font:600 19px/1 var(--serif);letter-spacing:.13em;text-transform:uppercase}
+.brand span,.number,.arrow,.kicker,a{color:var(--gold)}
+.label,h2,.kicker,.number{font:600 11px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-transform:uppercase;letter-spacing:.13em}
+.label,h2{color:var(--soft)}
+h1{font:400 clamp(34px,6vw,46px)/1.08 var(--serif);letter-spacing:-.032em;margin:15px 0 13px;text-wrap:balance}
 h1:focus{outline:none}
+h2{margin:24px 0 8px}
 p{margin:0;color:var(--soft);text-wrap:pretty}
+b,strong{color:var(--ink);font-weight:600}
 a{text-underline-offset:4px}
 button,textarea{font:inherit;color:inherit}
 button,summary{cursor:pointer}
-button{background:none;border:none;padding:0;text-align:left}
+button{background:none;border:0;padding:0;text-align:left}
 a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.open,.copy,.email{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;width:100%;padding:13px 16px;border:1px solid var(--gold);color:var(--ink);font-weight:600;text-decoration:none;margin-top:20px}
-.open:after{content:'↗';color:var(--gold);font:400 23px/1 system-ui}
-.tip,#privacy,details p{font-size:14px;color:var(--muted);line-height:1.5}
-.tip{margin-top:10px}
-h2{margin:28px 0 9px}
-.choice{width:100%;min-height:52px;padding:12px 0;border-top:1px solid var(--line)}
+a:focus-visible,button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.open,.copy,.email{min-height:52px;width:100%;padding:12px 15px;border:1px solid var(--gold);color:var(--ink);font-weight:600;text-decoration:none;margin-top:16px}
+.open:after,.email:after{content:'↗';color:var(--gold);font:400 21px/1 system-ui}
+.tip,footer p,details p,.sub{font-size:14px;color:var(--muted);line-height:1.45}
+.tip{margin-top:9px}
+.choice{width:100%;min-height:52px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.choice span:nth-last-child(2){flex:1}
 .choice:last-child{border-bottom:1px solid var(--line)}
-.arrow{font:400 20px/1 system-ui}
-.row{flex-wrap:wrap;margin-top:5px}
-.row button{color:var(--soft);font-size:14px;min-height:44px;text-decoration:underline;text-underline-offset:4px}
-.identity{margin-top:18px;padding:8px 12px;border:1px solid var(--line);flex-wrap:wrap}
-code{font:500 16px/1.5 ui-monospace,monospace}
-.copy{border-color:#707379;color:var(--ink);font-size:15px;min-height:46px;margin-top:12px}
-.identity .copy{width:auto;margin:0;min-height:44px;border:none;color:var(--gold);padding:0 4px}
-textarea{width:100%;font-size:16px;background:#1b1c1f;border:1px solid var(--gold);padding:12px;resize:vertical;margin:10px 0 2px}
-footer{margin-top:24px}
-summary{color:var(--gold);min-height:44px;padding:10px 0;font-size:15px}
-#privacy{margin-top:12px;border-top:1px solid var(--line);padding:16px 0 4px}
-@media(hover:hover){
-  .open:hover,.email:hover,.copy:hover{background:var(--ink);color:#101113}
-  .open:hover:after{color:inherit}
-  .choice:hover,.row button:hover,summary:hover{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
-}
-@media(max-width:420px){
-  .brand{font-size:16px}.label,.meta{font-size:10px}
-  .track{margin-bottom:16px}h1{font-size:clamp(30px,8.6vw,36px)}
-  footer{margin-top:14px}.open{padding:13px 12px}
-  .meta{flex-wrap:wrap;gap:8px}h2{margin-top:24px}
+.arrow{font:400 19px/1 system-ui}
+.number{font-variant-numeric:tabular-nums;min-width:21px}
+.sub{display:block;font-weight:400;margin-top:2px}
+.menu{margin-top:23px}
+.menu .choice{padding:16px 0;gap:16px}
+.top,.links{flex-wrap:wrap;gap:8px}
+.top button,.links button{min-height:44px;color:var(--soft);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.top{margin:-10px 0 6px}
+ol{padding-left:23px;color:var(--soft);margin:13px 0}
+li{padding-left:3px;margin-bottom:7px}
+li::marker{color:var(--gold);font-variant-numeric:tabular-nums}
+.identity{margin-top:15px;padding:5px 12px;border:1px solid var(--line);flex-wrap:wrap;gap:6px}
+code{font:500 16px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+.copy,.email{display:flex;align-items:center;justify-content:space-between;border-color:#696d70;font-weight:500}
+.identity .copy{width:auto;margin:0;padding:0;min-height:44px;border:none;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+textarea{margin-top:8px;background:#17191a;border:1px solid var(--gold);width:100%;padding:10px;resize:vertical}
+footer{margin-top:25px;border-top:1px solid var(--line)}
+summary{padding:15px 0;color:var(--ink);font-weight:500}
+details{margin-bottom:6px}
+details[open]{margin-bottom:18px}
+details p+p{margin-top:10px}
+details a,.links a{display:inline-block;padding:11px 0;font-size:14px}
+@media(hover:hover){.choice:hover,summary:hover,.choice:hover .sub{color:var(--gold)}.open:hover{background:var(--ink);border-color:var(--ink);color:#101113}.open:hover:after{color:#101113}}
+@media(max-width:520px){
+  main{padding-top:21px}
+  header{padding-bottom:16px;margin-bottom:17px}
+  .label,h2,.kicker{font-size:10px}
+  h1{font-size:clamp(30px,8.5vw,37px);margin:9px 0 12px}
+  h2{margin-top:22px}
+  .menu{margin-top:16px}
+  .menu .choice{padding:13px 0;gap:10px}
+  footer{margin-top:18px}
 }
 @media(max-width:355px){
-  .label{letter-spacing:.09em}header{padding-bottom:18px}
-  .open,.choice{font-size:15px}h1{margin-top:12px}
-  .identity{gap:4px}code{font-size:14px}
+  .brand{font-size:16px}.label{letter-spacing:.08em}header{gap:6px}
+  .number{display:none}.menu .choice{padding:10px 0}
+  .identity{padding:3px 7px}code{font-size:14px}
+}
+@media(max-width:520px) and (max-height:670px){
+  .menu{margin-top:12px}
+  .menu .choice{padding:8px 0}
+  .menu+h2{margin-top:12px}
+  .menu+h2+.open{margin-top:8px}
 }
 </style>
 </head>
 <body>
 <main>
-  <header><span class='brand'>Stratford<span>.</span></span><span class='label'>Client setup</span></header>
-  <section id='stage'>
-    <h1>Find your Facebook Page</h1>
-    <p>Look for your business in the list of Pages you manage. On the Facebook app, go to Menu → Pages.</p>
-    <a class='open' target='_blank' rel='noopener noreferrer' href='https://www.facebook.com/pages/?category=your_pages'>Open my Facebook Pages</a>
-    <p>For guided steps, enable JavaScript or <a href='mailto:ethan@stratfordads.com'>email Ethan</a>. Never share your password or login codes.</p>
+  <header><span class="brand">Stratford<span>.</span></span><span class="label">Facebook setup</span></header>
+  <section id="stage" aria-labelledby="title">
+    <h1 id="title">Choose your task</h1>
+    <p>Check your existing business before creating anything. Open Facebook in your own account.</p>
+    <a class="open" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/pages/?category=your_pages">Open my Facebook Pages</a>
+    <a class="open" target="_blank" rel="noopener noreferrer" href="https://business.facebook.com/">Open Meta Business Suite</a>
+    <p class="tip">On a computer, use the menu under Home to choose your business. Enable JavaScript for guided steps.</p>
   </section>
-  <footer hidden>
-    <details id='help'>
-      <summary>Need help with this step?</summary>
-      <p>Wrong screen? Open this guide in Safari or Chrome and check which profile and business are selected. If Meta hides a setting on mobile, try a computer. Never send passwords, codes or card details.</p>
-      <div id='helpActions'></div>
+  <footer>
+    <details id="help">
+      <summary>Stuck or seeing a different screen?</summary>
+      <p>Open this guide in Safari or Chrome, not inside a messaging app. Use your normal Facebook login and check the business name at the top left.</p>
+      <p>If a setting is missing on your phone, open this link on a computer. If Meta limits login attempts, wait rather than requesting more codes.</p>
+      <div id="support"></div>
     </details>
-    <p id='privacy'>Only sign in on Facebook or Instagram. Nothing is sent from this guide.</p>
+    <p>Only sign in on Facebook or Meta. Never share a password, login code or card number. Nothing here sends a message or starts ads.</p>
   </footer>
 </main>
 <script>
-const settings = 'https://business.facebook.com/latest/settings/';
-const pages = 'https://www.facebook.com/pages/?category=your_pages';
-const suite = 'https://business.facebook.com/';
-const accounts = settings + 'ad_accounts';
+const links = {
+  pages: ['Open my Facebook Pages', 'https://www.facebook.com/pages/?category=your_pages'],
+  newPage: ['Create a Facebook Page', 'https://www.facebook.com/pages/create/'],
+  suite: ['Open Meta Business Suite', 'https://business.facebook.com/'],
+  connect: ['Open Page settings', 'https://business.facebook.com/latest/settings/pages'],
+  ads: ['Open ad accounts', 'https://business.facebook.com/latest/settings/ad_accounts'],
+  manager: ['Check Ads Manager', 'https://adsmanager.facebook.com/'],
+  billing: ['Open Meta billing', 'https://business.facebook.com/billing_hub/payment_settings/'],
+  partners: ['Open partner settings', 'https://business.facebook.com/settings/partners']
+};
+const tasks = {
+  page: ['Find or create a Facebook Page', 'Your public business profile.', 'help/104002523024878'],
+  portfolio: ['Set up my business in Meta', 'Find or create a business portfolio.', 'business/help/1710077379203657'],
+  connect: ['Connect my Page', 'Check who owns your Page.', 'business/help/720478807965744'],
+  ads: ['Set up my ad account', 'Find one, create one or check billing.', 'business/help/915885887059947'],
+  partners: ['Give Stratford access', 'Share ad permissions only.', 'business/help/1717412048538897']
+};
 const partnerID = '1055861570245020';
-const stages = ['Facebook Page', 'Business portfolio', 'Instagram', 'Ad account', 'Partner access'];
+const permissions = 'Page → Ads. Ad account → Manage campaigns. Leave billing and full control off. Save, then check Assets you assigned.';
+const grantChoices = [
+  ['Both show under Assets you assigned', 'shared'],
+  ['Something is missing or pending', 'partnerHelp']
+];
 const screens = {
   page: {
-    step: 1, title: 'Find your Facebook Page',
-    text: 'Look for your business in the list of Pages you manage. Then come back here and choose what you found.',
-    link: ['Open my Facebook Pages', pages],
-    tip: 'In the Facebook app, tap Menu → Pages.',
+    title: 'Do you have a Facebook Page?',
+    text: 'Check the Pages you manage. If it’s missing, search Facebook for your business name and ask anyone who managed it before.',
+    link: 'pages', tip: 'In the Facebook app: Menu → Pages. An empty list can mean you need access.',
     prompt: 'What did you find?',
     choices: [
-      ['I have full control of my Page', 'business', 'Page: I have full control.'],
-      ['I can’t find it or need a new Page', 'findPage'],
-      ['I found it but need access', 'pageAccess']
-    ]
-  },
-  findPage: {
-    step: 1, title: 'Check for an existing Page',
-    text: 'In Facebook, tap Search and try your current and past business names. Ask anyone who managed the business before. An empty list can mean you need access.',
-    link: ['Open Facebook Pages', 'https://www.facebook.com/pages/'],
-    tip: 'An Instagram account isn’t a Facebook Page.',
-    choices: [
-      ['I found it but need access', 'pageAccess'],
-      ['I checked. I need a new Page', 'newPage']
+      ['I have full control of our Page', 'pageReady'],
+      ['I checked with the owner. No Page exists', 'newPage'],
+      ['I need access or I’m not sure', 'pageHelp']
     ]
   },
   newPage: {
-    step: 1, title: 'Create your business Page',
-    text: 'Sign in with your own profile. Enter the business name, pick a category and add a short bio. Choose Create Page.',
-    link: ['Create a Facebook Page', 'https://www.facebook.com/pages/create/'],
-    tip: 'On mobile: Menu → Pages → Create. Add your logo and website, then copy the public Page link.',
-    choices: [['My Page is ready', 'business', 'Page: I created the business Page.']]
+    title: 'Create your business Page',
+    steps: ['Use your own Facebook profile. Enter your business name, category and a short bio.', 'Choose Create Page. Add your logo and website, then copy the public Page link.'],
+    link: 'newPage', tip: 'On a phone: Menu → Pages → Create. If you find an existing Page, stop and use it.',
+    choices: [['I created my Page', 'pageReady'], ['I found a Page or can’t create one', 'pageHelp']]
   },
-  pageAccess: {
-    step: 1, title: 'Ask the Page owner for access',
-    text: 'The person with full control can restore your access. Don’t create another Page while you wait.',
-    request: 'Can you check my access to our Facebook Page? Switch into the Page and open Settings → Page setup → Page access. Please confirm the business owner has full control.',
-    retry: 'page'
+  pageReady: {
+    title: 'You have a Page',
+    text: 'If you just needed a public Page, you can stop here. For ads, check your business next.',
+    note: 'I found or created my Facebook Page.', prompt: 'Optional next step',
+    choices: [['I have a business portfolio', '#connect'], ['I need to find or set one up', '#portfolio']]
   },
-  business: {
-    step: 2, title: 'Check who owns your Page',
-    text: 'In Meta, select your business, not the agency. Open your Page and check that your business owns it and you have full control.',
-    link: ['Open Page settings', settings + 'pages'],
-    tip: 'A business portfolio is where Meta groups your company’s Pages and ad accounts.',
+  pageHelp: {
+    title: 'Check with the Page owner',
+    text: 'If a Page exists, ask the owner to switch into it and check Settings → Page setup → Page access. Don’t create a duplicate.',
+    request: 'Could you check whether our business already has a Facebook Page and confirm the owner has full control? Please send the Page link if it exists.'
+  },
+  portfolio: {
+    title: 'Find your business portfolio',
+    text: 'A portfolio holds your Page and ad account. Open the menu under Home at the top left. Look for your business, not Stratford.',
+    link: 'suite', tip: 'Use a computer if you don’t see the menu. Ask any past admin before making a new portfolio.',
+    prompt: 'Is your business listed?',
     choices: [
-      ['My business owns the Page', 'instagram', 'Ownership: confirmed in our portfolio.'],
-      ['I see my business but not my Page', 'addPage'],
-      ['I can’t find my business', 'findBusiness'],
-      ['Another owner is listed or I need access', 'businessAccess']
+      ['Yes, I have full control', 'portfolioReady'],
+      ['We checked. Nobody has created one', 'newPortfolio'],
+      ['I need access or I’m not sure', 'portfolioHelp']
     ]
   },
-  findBusiness: {
-    step: 2, title: 'Find your business portfolio',
-    text: 'Open the business menu in Meta Business Suite. Look for your company and ask any former admin before creating a portfolio.',
-    link: ['Open Business Suite', suite],
-    choices: [
-      ['It exists but I need access', 'businessAccess'],
-      ['I confirmed we have no portfolio', 'newBusiness']
-    ]
+  newPortfolio: {
+    title: 'Create a business portfolio',
+    steps: ['On a computer, open the menu under Home → Create a business portfolio.', 'Enter your business name, your name and work email. Submit and confirm your email if prompted.'],
+    link: 'suite', tip: 'If the menu is missing on your phone, switch to a computer. If your business is listed, select it instead.',
+    choices: [['I can select my business now', 'portfolioReady'], ['I’m blocked or waiting for approval', 'portfolioHelp']]
   },
-  newBusiness: {
-    step: 2, title: 'Create your portfolio',
-    text: 'In the business menu, choose Create a business portfolio. Enter your business name, your name and your work email. Confirm the email if asked.',
-    link: ['Open Business Suite', suite],
-    tip: 'If this option is missing on your phone, use Business Suite on a computer.',
-    choices: [['My portfolio is ready', 'addPage', 'Portfolio: created for the business.']]
+  portfolioReady: {
+    title: 'Use your existing business',
+    text: 'Keep that business selected in Meta. You don’t need another portfolio.',
+    note: 'I can select my business portfolio and have full control.', prompt: 'What do you need next?',
+    choices: [['Check my Page in this business', '#connect'], ['Find or create my Page', '#page'], ['Check my ad account', '#ads']]
+  },
+  portfolioHelp: {
+    title: 'Find the business admin',
+    text: 'You may have Page access without control of the business. Ask the owner which portfolio to use. Don’t open a second one.',
+    request: 'Which Meta business portfolio owns our Page and ad account? Can the owner check my access in Settings → People?'
+  },
+  connect: {
+    title: 'Is your Page listed?',
+    text: 'Check the business name at the top left. Choose your own business, then look under Accounts → Pages. Select your Page to check who owns it.',
+    link: 'connect', tip: 'Already have an ad account? Keep it. You’re just checking your Page.',
+    prompt: 'What do you see?',
+    choices: [
+      ['My business owns the Page and I have full control', 'connected'],
+      ['I control the Page, but it’s not listed', 'addPage'],
+      ['I need to find or create a Page', '#page'],
+      ['I can’t find my business', '#portfolio'],
+      ['Another owner, pending request or no access', 'ownershipHelp']
+    ]
   },
   addPage: {
-    step: 2, title: 'Add your Page to your business',
-    text: 'Choose your own business. Select Add → Add an existing Facebook Page and paste the Page link. Check the match, read Meta’s terms and confirm as the owner.',
-    link: ['Open Pages in Meta', settings + 'pages'],
-    tip: 'Wait for your business to appear as the owner. A pending request doesn’t count.',
-    choices: [
-      ['My business is now the owner', 'instagram', 'Ownership: Page added to our portfolio.'],
-      ['It’s pending or owned elsewhere', 'businessAccess']
-    ]
+    title: 'Add your existing Page',
+    text: 'Only continue if you control the Page and this is the business that should own it.',
+    steps: ['Under Accounts → Pages, choose + Add → Add an existing Facebook Page.', 'Paste the Page link. Review ownership, people and terms before confirming. Check that your business is shown as owner.'],
+    link: 'connect', tip: 'A pending request isn’t approval. Never disconnect a Page to get around an ownership warning.',
+    choices: [['My business now owns the Page', 'connected'], ['Pending, wrong owner or no access', 'ownershipHelp']]
   },
-  businessAccess: {
-    step: 2, title: 'Confirm ownership first',
-    text: 'Wait for the current admin to confirm your access and any pending request. Don’t move the Page or make another portfolio.',
-    request: 'Could you check Settings → People and Accounts → Pages in Meta Business Suite? Please confirm our business owns the Page and the business owner has full control.',
-    retry: 'business'
+  ownershipHelp: {
+    title: 'Wait for the Page owner',
+    text: 'A pending request is not approval. Ask the current owner to check the request and the business name. Don’t remove the Page or make a new one.',
+    request: 'Could you confirm which business owns our Facebook Page and check for a pending Page request in Meta Business Suite?'
   },
-  instagram: {
-    step: 3, title: 'Will you use Instagram?',
-    text: 'Check the Instagram handle for your business. To connect it, open your Facebook Page and choose Settings → Linked accounts → Instagram.',
-    link: ['Check Instagram accounts', settings + 'instagram_accounts'],
-    tip: 'If you see another business here, ask for help before making changes.',
-    choices: [
-      ['My Instagram is connected', 'account', 'Instagram: linked.'],
-      ['Skip Instagram for now', 'account', 'Instagram: skipped.']
-    ]
+  connected: {
+    title: 'Your Page is in place',
+    text: 'If the correct ad account is in this same business, go straight to partner access.',
+    note: 'I checked that my business owns the Facebook Page.', prompt: 'Next',
+    choices: [['Share access with Stratford', '#partners'], ['Check my ad account first', '#ads']]
   },
-  account: {
-    step: 4, title: 'Find your ad account',
-    text: 'Choose your company and match the ad account by name and ID. Make sure you can manage it.',
-    link: ['Open ad accounts', accounts],
-    tip: 'Past ads or boosted posts? Your business may already have an account.',
+  ads: {
+    title: 'Find your ad account',
+    text: 'Choose your business at the top left. Under Accounts → Ad accounts, match the account name and ID. A past boost may have created one.',
+    link: 'ads', prompt: 'Which describes your account?',
     choices: [
-      ['I manage this ad account', 'billing', 'Ad account: access confirmed.'],
-      ['I can’t find our ad account', 'findAccount'],
-      ['I need permission', 'accountAccess']
+      ['I manage the correct account', 'adReady'],
+      ['I can’t find it or have never run ads', 'findAccount'],
+      ['I need access or the account is restricted', 'adHelp'],
+      ['I can’t find my business', '#portfolio']
     ]
   },
   findAccount: {
-    step: 4, title: 'Check Ads Manager first',
-    text: 'Check the account menu and ask anyone who ran past ads which account they used. An empty list may mean you need access.',
-    link: ['Open Ads Manager', 'https://adsmanager.facebook.com/'],
-    choices: [
-      ['It exists but I need access', 'accountAccess'],
-      ['I confirmed we have no ad account', 'newAccount']
-    ]
+    title: 'Check Ads Manager first',
+    text: 'Look in the account menu. Ask anyone who has advertised for the business. A missing account may belong to another portfolio.',
+    link: 'manager', prompt: 'After checking',
+    choices: [['We confirmed no ad account exists', 'newAccount'], ['It exists but isn’t listed, or I’m unsure', 'adHelp']]
   },
   newAccount: {
-    step: 4, title: 'Create an ad account',
-    text: 'In your own business, choose Add → Create a new ad account. Review the currency and time zone before confirming.',
-    link: ['Open ad account settings', accounts],
-    choices: [['The account is ready', 'billing', 'Ad account: created for the business.']]
+    title: 'Create one ad account',
+    steps: ['In your own portfolio, choose + Add → Create a new ad account.', 'Confirm the business, currency and time zone carefully before creating. Check it appears under Ad accounts.'],
+    link: 'ads', choices: [['I can manage the new account', 'adReady'], ['I’m blocked or it’s still pending', 'adHelp']]
   },
-  accountAccess: {
-    step: 4, title: 'Ask the admin for access',
-    text: 'Wait for the business owner to confirm your account and access before you continue.',
-    request: 'Please check our ad account in Meta Business Suite. Can you confirm which account belongs to our business and that I have access to it?',
-    retry: 'account'
+  adReady: {
+    title: 'Keep that ad account',
+    text: 'Only the owner should enter business and payment details on Meta. No need to enter them here.',
+    note: 'I can manage the right ad account.', prompt: 'What do you need next?',
+    choices: [['Check billing privately', 'billing'], ['Connect my Page', '#connect'], ['Share access with Stratford', '#partners']]
   },
   billing: {
-    step: 4, title: 'Check billing privately',
-    text: 'Select your ad account, then open Billing & payments. Confirm the business details and payment method there. Your business pays Meta directly.',
-    link: ['Open Meta billing', 'https://business.facebook.com/billing_hub/payment_settings/'],
-    tip: 'Never send anyone your card details or verification codes.',
-    choices: [['I checked billing on Meta', 'partner', 'Billing: checked privately.']]
+    title: 'Check billing in Meta',
+    text: 'Select the correct account. Check business information and payment method under Billing & payments. Never send payment details to us.',
+    link: 'billing', choices: [['I checked on Meta', 'billingDone'], ['I can’t verify billing', 'adHelp']]
   },
-  partner: {
-    step: 5, title: 'Give Stratford ad access',
-    text: 'Copy our business ID. In your portfolio, choose Add → Give a partner access to your assets. Paste the ID and confirm Stratford’s name.',
-    link: ['Open partner settings', 'https://business.facebook.com/settings/partners'],
-    tip: 'Allow Page ads and ad campaigns only. Include Instagram for ads if linked. Keep billing and full control. Save and check the Partners list.',
-    choices: [['Stratford appears under Partners', 'done', 'Partner: Stratford is listed.']]
+  billingDone: {
+    title: 'Billing check noted',
+    text: 'Your business keeps control of payment. This is not authorization to spend.',
+    note: 'I reviewed billing privately in Meta.', choices: [['Check my Page', '#connect'], ['Share access with Stratford', '#partners']]
   },
-  done: {
-    step: 5, title: 'Your update is ready',
-    text: 'Let Ethan know so he can verify access. Add your public Page link if you have it. No ads or spending have been approved.'
+  adHelp: {
+    title: 'Ask the account owner',
+    text: 'Check who owns the account and what access you have. Do not make another account to get around a restriction.',
+    request: 'Could you confirm which ad account belongs to us, which portfolio owns it and whether the account owner can manage it?'
+  },
+  partners: {
+    title: 'Ready to share access?',
+    text: 'Before sharing, confirm that you control both the Facebook Page and ad account in your own business portfolio.',
+    prompt: 'What do you control?',
+    choices: [['Both are ready in my business', 'lookup'], ['I need to check my Page', '#connect'], ['I need to check my ad account', '#ads'], ['I don’t have full control', 'partnerHelp']]
+  },
+  lookup: {
+    title: 'Is Stratford already listed?',
+    text: 'Select your own business at the top left. Under Users → Partners, look for Stratford Advertisements. If listed, select it → Assign assets. If not, come back for our ID.',
+    link: 'partners', tip: 'Already shared? Check Assets you assigned. Don’t add the same partner twice.',
+    prompt: 'In your Partners list',
+    choices: [['Stratford is listed', 'existing'], ['Stratford is not listed', 'invite'], ['Wrong business or no access', 'partnerHelp']]
+  },
+  existing: {
+    title: 'Choose Assign assets',
+    steps: ['Select Stratford Advertisements → Assets you assigned. If both permissions are correct, skip the next step.', 'Choose Assign assets for anything missing. ' + permissions],
+    link: 'partners', tip: 'Assets assigned to you is the opposite direction.',
+    prompt: 'Check the Page and ad account', choices: grantChoices
+  },
+  invite: {
+    title: 'Add Stratford as a partner',
+    text: 'Choose + Add → Give a partner access to your assets. Paste our ID, choose Next and check for Stratford Advertisements.',
+    partnerID: true, link: 'partners', tip: permissions,
+    prompt: 'Check the Page and ad account', choices: grantChoices
+  },
+  partnerHelp: {
+    title: 'Pause before sharing',
+    text: 'The business owner needs full control. If a request is pending, wait for approval. Do not add a substitute Page or account.',
+    request: 'Can the owner check our portfolio and confirm which Page and ad account Stratford should have permission to advertise with?'
+  },
+  shared: {
+    title: 'Ready for us to verify',
+    text: 'Send your update to Ethan. We’ll check access on our side. This does not approve any ads or spending.',
+    note: 'I see our Page and ad account under Stratford Advertisements → Assets you assigned. Please verify access on your side.'
   }
 };
-
-const stage = document.querySelector('#stage');
-const help = document.querySelector('#help');
-const helpActions = document.querySelector('#helpActions');
+const stage = document.getElementById('stage');
+const help = document.getElementById('help');
+const support = document.getElementById('support');
+const taskFromHash = () => {
+  const key = location.hash.slice(1);
+  return Object.hasOwn(tasks, key) ? key : '';
+};
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -244,25 +308,30 @@ function element(tag, text, className) {
   if (className) node.className = className;
   return node;
 }
-
-function button(label, handle, className) {
+function button(label, action, className) {
   const control = element('button', label, className);
   control.type = 'button';
-  control.onclick = handle;
+  control.onclick = action;
   return control;
 }
-
-function copyButton(label, value) {
+function external(label, url, className) {
+  const anchor = element('a', label, className);
+  anchor.href = url;
+  anchor.rel = 'noopener noreferrer';
+  anchor.target = '_blank';
+  return anchor;
+}
+function copy(label, text) {
   const control = button(label, async () => {
     try {
-      await navigator.clipboard.writeText(value);
+      await navigator.clipboard.writeText(text);
       control.textContent = 'Copied';
     } catch {
       const manual = element('textarea');
-      manual.readOnly = true;
-      manual.rows = value.includes('\n') ? 6 : 2;
-      manual.value = value;
       manual.setAttribute('aria-label', 'Select and copy manually');
+      manual.rows = text.length < 30 ? 2 : 5;
+      manual.value = text;
+      manual.readOnly = true;
       control.replaceWith(manual);
       manual.focus();
       manual.select();
@@ -271,104 +340,119 @@ function copyButton(label, value) {
   control.setAttribute('aria-live', 'polite');
   return control;
 }
-
-function addUpdate(parent, message) {
+function contact(container, message, label) {
   const email = element('a', 'Draft an email to Ethan', 'email');
   email.href = 'mailto:ethan@stratfordads.com?subject=Facebook%20setup&body=' + encodeURIComponent(message);
-  parent.append(email, copyButton('Copy my setup update', message));
+  container.append(copy(label, message), email);
+}
+function option(label, action, description, number) {
+  const control = button('', action, 'choice');
+  if (number) control.append(element('span', number, 'number'));
+  const content = element('span', label);
+  if (description) content.append(element('span', description, 'sub'));
+  const arrow = element('span', '→', 'arrow');
+  arrow.setAttribute('aria-hidden', 'true');
+  control.append(content, arrow);
+  return control;
 }
 
-function follow(route) {
-  let name = 'page';
-  const visited = [];
-  const notes = [];
-  for (const index of route) {
-    const choice = screens[name].choices?.[index];
-    if (!Number.isInteger(index) || !choice) return follow([]);
-    visited.push(name);
-    name = choice[1];
-    if (choice[2]) notes.push(choice[2]);
+function visit(task, path = []) {
+  history.pushState({guide: {task, path}}, '', '#' + task);
+  render();
+}
+
+function resolve(task, path) {
+  let name = task;
+  for (const index of path) {
+    const destination = screens[name]?.choices?.[index]?.[1];
+    if (!Number.isInteger(index) || !Object.hasOwn(screens, destination)) return task;
+    name = destination;
   }
-  return {name, visited, notes};
+  return name;
+}
+function showMenu() {
+  const menu = element('div', '', 'menu');
+  Object.entries(tasks).forEach(([key, labels], index) => {
+    menu.append(option(labels[0], () => visit(key), labels[1], '0' + (index + 1)));
+  });
+  const quickLink = external(...links.pages, 'open');
+  quickLink.addEventListener('click', () => visit('page'));
+  stage.append(element('h1', 'What do you need?'),
+    element('p', 'Pick a task for the exact steps in Meta.'),
+    menu, element('h2', 'Not sure? Start here'), quickLink);
 }
 
-let route = [];
-function restore() {
-  const saved = history.state?.setup;
-  route = Array.isArray(saved) && saved.length < Object.keys(screens).length ? saved : [];
-  if (follow(route).visited.length !== route.length) route = [];
-  render();
+function showAnswers(task, screen, path) {
+  if (!screen.choices) return;
+  const group = element('div');
+  for (const [index, [label, next]] of screen.choices.entries()) {
+    const choose = () => next.startsWith('#') ? visit(next.slice(1)) : visit(task, path.concat(index));
+    group.append(option(label, choose));
+  }
+  stage.append(element('h2', screen.prompt || 'When you’re back'), group);
 }
 
-function advance(index) {
-  const next = [...route, index];
-  history.pushState({setup: next}, '');
-  route = next;
-  render();
-}
-
-function render() {
-  const {name, visited, notes} = follow(route);
-  const screen = screens[name];
-  const finished = name === 'done';
-  const heading = element('h1', screen.title);
-  heading.tabIndex = -1;
-  const track = element('div', '', 'track');
-  track.setAttribute('aria-hidden', 'true');
-  stages.forEach((label, index) => track.append(element('span', '', index < screen.step ? 'filled' : '')));
-  const meta = element('div', '', 'meta');
-  meta.append(element('span', finished ? 'Setup summary' : 'Step ' + screen.step + ' of ' + stages.length));
-  if (!finished) meta.append(element('span', stages[screen.step - 1]));
-  stage.replaceChildren(track, meta, heading, element('p', screen.text));
-
-  if (name === 'partner') {
+function showTask(task, screen, path) {
+  const bar = element('nav', '', 'top');
+  bar.setAttribute('aria-label', 'Guide navigation');
+  if (path.length) bar.append(button('← Back', () => history.back()));
+  bar.append(button('All tasks', () => visit('')));
+  stage.append(bar, element('h1', screen.title));
+  if (screen.text) stage.append(element('p', screen.text));
+  if (screen.steps) {
+    const steps = element('ol');
+    for (const item of screen.steps) steps.append(element('li', item));
+    stage.append(steps);
+  }
+  if (screen.partnerID) {
     const identity = element('div', '', 'identity');
-    identity.append(element('code', partnerID), copyButton('Copy ID', partnerID));
+    identity.append(element('code', partnerID), copy('Copy ID', partnerID));
     stage.append(identity);
   }
   if (screen.link) {
-    const open = element('a', screen.link[0], 'open');
-    open.href = screen.link[1];
-    open.target = '_blank';
-    open.rel = 'noopener noreferrer';
-    stage.append(open);
+    stage.append(external(...links[screen.link], 'open'),
+      element('p', 'Opens in a new tab. Return here after you check.', 'tip'));
   }
   if (screen.tip) stage.append(element('p', screen.tip, 'tip'));
   if (screen.request) {
-    stage.append(copyButton('Copy a message for the admin', screen.request));
-    stage.append(button('Check again', () => history.go(visited.indexOf(screen.retry) - route.length), 'choice'));
+    stage.append(copy('Copy a message for the owner', screen.request),
+      option('Check again', () => visit(task)));
   }
-  if (screen.choices) {
-    stage.append(element('h2', screen.prompt || 'When you’re back'));
-    const choices = element('div');
-    screen.choices.forEach(([label], index) => {
-      const choice = button(label, () => advance(index), 'choice');
-      const arrow = element('span', '→', 'arrow');
-      arrow.setAttribute('aria-hidden', 'true');
-      choice.append(arrow);
-      choices.append(choice);
-    });
-    stage.append(choices);
+  showAnswers(task, screen, path);
+  if (screen.note) {
+    const update = ['Hi Ethan,', screen.note, 'For setup only. No ad spend authorized.'].join('\n');
+    contact(stage, update, 'Copy my setup update');
   }
-
-  const intro = finished ? 'My setup is ready for you to verify.' : 'I need help with: ' + screen.title + '.';
-  const message = ['Hi Ethan,', intro, ...notes, 'For setup only. No ad spend authorized.'].join('\n');
-  help.open = false;
-  help.hidden = finished;
-  helpActions.replaceChildren();
-  addUpdate(finished ? stage : helpActions, message);
-  if (route.length) {
-    const row = element('nav', '', 'row');
-    row.append(button('← Back', () => history.back()), button('Start over', () => history.go(-route.length)));
-    stage.append(row);
-  }
-  document.querySelector('footer').hidden = false;
-  heading.focus({preventScroll: true});
-  window.scrollTo(0, 0);
 }
-
-window.addEventListener('popstate', restore);
-restore();
+function render() {
+  const task = taskFromHash();
+  const saved = history.state?.guide;
+  const path = saved?.task === task && Array.isArray(saved.path) && saved.path.length < 8 ? saved.path : [];
+  const name = resolve(task, path);
+  stage.replaceChildren();
+  if (task) showTask(task, screens[name], name === task ? [] : path);
+  else showMenu();
+  const heading = stage.querySelector('h1');
+  heading.id = 'title';
+  heading.tabIndex = -1;
+  heading.focus({preventScroll: true});
+  document.title = heading.textContent + ' | Stratford';
+  help.open = false;
+  support.replaceChildren();
+  if (task) {
+    support.append(external('Meta help for this task', 'https://www.facebook.com/' + tasks[task][2]));
+    const current = new URL(document.URL);
+    if (current.origin === 'https://stratfordads.com') {
+      support.append(copy('Copy this task link', current.origin + current.pathname + '#' + task));
+    }
+  }
+  const topic = task ? tasks[task][0] + ' / ' + screens[name].title : 'Choosing a Facebook setup task';
+  contact(support, 'Hi Ethan, I need help with: ' + topic + '. Can you walk me through this step?', 'Copy my help request');
+  document.documentElement.scrollTop = 0;
+}
+window.addEventListener('popstate', render);
+window.addEventListener('hashchange', render);
+render();
 </script>
 </body>
 </html>
