@@ -2,8 +2,8 @@
 <html lang="en"><head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Stratford Advertisements — Meta Advertising for Practices That Mean to Grow</title>
-<meta name="description" content="Stratford runs Meta advertising for luxury real estate, developments, and premium practices. You keep your ad budget. We fill your calendar."/>
+<title>Stratford Advertisements | Luxury Real Estate Advertising</title>
+<meta name="description" content="Facebook and Instagram advertising for luxury residential developments, brokerages and agents. Connect buyer inquiries to floor plans, previews and private tours."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
@@ -91,12 +91,21 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 .cta h2{font-family:var(--serif);font-size:clamp(34px,5.5vw,64px);line-height:1.05;max-width:16ch;margin:0 auto}
 .cta p{margin:22px auto 0;color:var(--muted);font-size:17px;max-width:460px}
 .cta .acts{margin-top:40px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.sites{padding:clamp(40px,5vw,64px) 0;border-top:1px solid var(--line)}
+.site-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.site-links img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.site-name{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 4px;font:500 clamp(23px,2.4vw,30px)/1.2 var(--serif)}
+.site-name span{color:var(--gold-soft);font:300 20px/1 var(--font)}
+.site-domain{display:block;font-size:14px;color:var(--muted)}
+.site-links a:focus-visible{outline:1px solid var(--gold-soft);outline-offset:6px}
+.site-links a:is(:hover,:focus-visible) .site-domain{color:var(--gold-soft);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:680px){.site-links{grid-template-columns:1fr}}
 /* FOOTER */
 .foot{border-top:1px solid var(--line);padding:56px 0 40px}
 .foot .in{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap}
 .foot .logo{font-size:18px}
 .foot .tag{color:var(--muted);font-size:13.5px;margin-top:10px;max-width:260px}
-.foot .cols{display:flex;gap:56px}
+.foot .cols{display:flex;gap:40px 56px;flex-wrap:wrap;max-width:100%;overflow-wrap:anywhere}
 .foot h5{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);margin-bottom:14px}
 .foot a{display:block;font-size:14px;color:var(--muted);padding:4px 0}
 .foot a:hover{color:var(--ink)}
@@ -107,6 +116,32 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
   .navlinks{display:none}
 }
 .hero{position:relative;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/hero-office.png") center center / cover no-repeat;filter:brightness(1.25) saturate(1.05);}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,11,.70) 0%,rgba(10,10,11,.35) 45%,rgba(10,10,11,.12) 100%),linear-gradient(180deg,rgba(10,10,11,.15),rgba(10,10,11,.75));}.hero .wrap{position:relative;z-index:1}
+@media(max-width:560px){
+  .nav .in{padding:14px 16px;gap:8px}
+  .nav .logo{font-size:16px;letter-spacing:.1em}
+  .nav .btn{white-space:nowrap;font-size:11px}
+  .wrap{padding:0 20px}
+  .hero{min-height:calc(100svh - 70px);padding:40px 0}
+  .hero h1{font-size:clamp(37px,10.7vw,52px)}
+  .hero .acts{margin-top:28px}
+  .hero .fine{font-size:10px;line-height:1.8}
+  .verts .row{gap:20px;text-align:center}
+  .price{padding:30px 20px}
+}
+.hero .wrap{width:100%}
+.hero::after{background:linear-gradient(90deg,rgba(8,9,11,.86),rgba(8,9,11,.68) 44%,rgba(8,9,11,.18) 85%),linear-gradient(0deg,rgba(8,9,11,.8),transparent 80%)}
+.hero .lead{color:#e0dfda}
+.hero .fine{color:#c5c1b9}
+.hero .kicker{color:#ebd3a6}
+.hero h1 .g{color:#ebd3a6}
+.price[id]{scroll-margin-top:110px}
+@media(prefers-reduced-motion:reduce){
+  [data-r]{transition:none;opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+@media(max-width:640px){
+  .hero::after{background:linear-gradient(90deg,rgba(9,10,12,.82),rgba(9,10,12,.54)),linear-gradient(0deg,rgba(9,10,12,.9),transparent 75%)}
+}
 </style></head>
 <body>
 <nav class="nav" id="nav"><div class="in">
@@ -116,32 +151,32 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="kicker" data-r>Meta Advertising &middot; Done For You</div>
-  <h1 data-r style="--d:80ms">You keep your budget.<br>We fill your <span class="g">calendar</span>.</h1>
-  <p class="lead" data-r style="--d:200ms">Stratford runs Meta advertising for luxury real estate, developments, and premium practices &mdash; turning local attention into booked appointments, without ever holding your ad spend.</p>
+  <div class="kicker" data-r>Luxury real estate advertising</div>
+  <h1 data-r style="--d:80ms">From first look<br>to <span class="g">private tour.</span></h1>
+  <p class="lead" data-r style="--d:200ms">We build Facebook and Instagram campaigns for luxury homes and new developments. Your sales team sees which property caught a buyer&rsquo;s eye and whether they want a floor plan, pricing or a tour.</p>
   <div class="acts" data-r style="--d:300ms">
-    <a href="#pricing" class="btn gold">Start Free Trial</a>
-    <a href="#contact" class="btn line">Speak With Us</a>
+    <a href="#contact" class="btn line">Discuss a property</a>
+    <a href="#pricing" class="btn line">View plans</a>
   </div>
   <div class="fine" data-r style="--d:420ms">14-Day Trial &nbsp;&middot;&nbsp; No Contract &nbsp;&middot;&nbsp; You Own Your Account</div>
 </div></header>
 
 <div class="verts"><div class="wrap"><div class="row" data-r>
-  <span>Developments</span><span>Residential Brokerages</span><span>Premium Practices</span><span>Med Spa & Aesthetics</span><span>Luxury Real Estate</span>
+  <span>Developments</span><span>Branded Residences</span><span>Residential Brokerages</span><span>Luxury Agents</span>
 </div></div></div>
 
 <section class="sec" id="services"><div class="wrap">
   <div class="shead" data-r>
     <div class="kicker">What We Do</div>
-    <h2>A complete growth engine, run for you.</h2>
-    <p>We don't simply place ads. We build the system that carries a stranger from a scroll to a booked appointment on your calendar.</p>
+    <h2>What would this buyer like to see?</h2>
+    <p>A buyer comparing two floor plans needs a different reply from someone ready to tour on Saturday. We design the ad and inquiry form to make that distinction clear.</p>
   </div>
   <div class="svc">
-    <div class="item" data-r><div class="num">01</div><h3>Targeted Meta Advertising</h3><p>Facebook and Instagram campaigns built to reach qualified, affluent buyers &mdash; patients or buyers &mdash; in your market.</p></div>
-    <div class="item" data-r><div class="num">02</div><h3>Instant Lead Response</h3><p>Every inquiry is answered the moment it arrives, so a warm lead is never lost to a busy front desk.</p></div>
-    <div class="item" data-r><div class="num">03</div><h3>Booked Appointments</h3><p>Interested leads are routed directly to your calendar. You simply show up and do your work.</p></div>
-    <div class="item" data-r><div class="num">04</div><h3>Creative &amp; Copy</h3><p>Advertising written and designed to match your brand and command attention in your market.</p></div>
-    <div class="item" data-r><div class="num">05</div><h3>Reporting &amp; Optimization</h3><p>A clear view of every lead and dollar, refined every week so your results compound.</p></div>
+    <div class="item" data-r><div class="num">01</div><h3>Launch planning</h3><p>We match the invitation to what you can offer today, from early updates to a furnished model tour.</p></div>
+    <div class="item" data-r><div class="num">02</div><h3>Property advertising</h3><p>We pair your approved photography or renderings with a specific reason to inquire about the home.</p></div>
+    <div class="item" data-r><div class="num">03</div><h3>Buyer inquiries</h3><p>Buyers choose what they want to receive and how they prefer to hear from your team.</p></div>
+    <div class="item" data-r><div class="num">04</div><h3>Sales follow-up</h3><p>The assigned agent sees the property, the ad and the request together, ready for a personal reply.</p></div>
+    <div class="item" data-r><div class="num">05</div><h3>Reporting</h3><p>We compare spend and inquiries with the conversations and tours your team records.</p></div>
   </div>
 </div></section>
 
@@ -165,13 +200,13 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 <section class="sec"><div class="wrap">
   <div class="shead" data-r style="text-align:center;margin-left:auto;margin-right:auto">
     <div class="kicker">The Approach</div>
-    <h2>Four steps to a fuller calendar.</h2>
+    <h2>One listing, from ad to appointment.</h2>
   </div>
   <div class="proc">
-    <div class="s" data-r><div class="n">I</div><h4>We Build</h4><p>Your campaigns are created and launched, tailored to your practice.</p></div>
-    <div class="s" data-r style="--d:90ms"><div class="n">II</div><h4>Leads Arrive</h4><p>Local clients respond &mdash; and receive an immediate reply.</p></div>
-    <div class="s" data-r style="--d:180ms"><div class="n">III</div><h4>They Book</h4><p>Interested leads land directly on your calendar.</p></div>
-    <div class="s" data-r style="--d:270ms"><div class="n">IV</div><h4>You Grow</h4><p>We optimize weekly and report. You simply show up.</p></div>
+    <div class="s" data-r><div class="n">I</div><h4>The home</h4><p>You select a residence available to tour and approve the photos and budget.</p></div>
+    <div class="s" data-r style="--d:90ms"><div class="n">II</div><h4>The invitation</h4><p>We run an ad inviting buyers to request a floor plan or a private tour.</p></div>
+    <div class="s" data-r style="--d:180ms"><div class="n">III</div><h4>The reply</h4><p>Your agent sends the requested plan or confirms a time to visit.</p></div>
+    <div class="s" data-r style="--d:270ms"><div class="n">IV</div><h4>The review</h4><p>We look at which ads led to visits and decide what to run next.</p></div>
   </div>
 </div></section>
 
@@ -182,19 +217,19 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
     <p style="margin-left:auto;margin-right:auto">You pay Meta directly &mdash; our management fee is flat and separate. No long-term lock-in.</p>
   </div>
   <div class="prices">
-    <div class="price" data-r>
+    <div class="price" id="growth" data-r>
       <div class="nm">Real Estate Growth</div><div class="amt">$2,500<span> / month</span></div><div class="meta">For Agents</div>
       <div class="d">For agents ready to bring in exclusive buyer and seller leads.</div>
       <ul><li>Full campaign setup &amp; management</li><li>Exclusive leads &mdash; yours alone</li><li>Instant lead follow-up</li><li>Live results dashboard</li><li>Full account ownership &middot; no lock-in</li></ul>
       <a href="https://buy.stripe.com/eVq3cobTZa5G2lh3BL0ZW05" class="btn line" style="justify-content:center">Start Growth</a>
     </div>
-    <div class="price feat" data-r style="--d:90ms">
+    <div class="price feat" id="pro" data-r style="--d:90ms">
       <div class="nm">Real Estate Pro</div><div class="amt">$5,000<span> / month</span></div><div class="meta">Teams &amp; Brokerages</div>
       <div class="d">For teams, brokerages, and high-volume agents who want the full engine.</div>
       <ul><li>Everything in Growth</li><li>Priority strategy &amp; turnaround</li><li>Advanced audiences &amp; funnels</li><li>Multi-listing campaigns</li><li>Dedicated reporting</li></ul>
       <a href="https://buy.stripe.com/28E4gsgaf5Pq5xt0pz0ZW06" class="btn gold" style="justify-content:center">Start Pro</a>
     </div>
-    <div class="price" data-r style="--d:180ms">
+    <div class="price" id="development" data-r style="--d:180ms">
       <div class="nm">Development</div><div class="amt">$10,000<span> / month</span></div><div class="meta">Developments &amp; Branded Residences</div>
       <div class="d">The full engine for developments &mdash; pre-launch waitlists, qualified buyer pipeline, and clean handoff to your sales team.</div>
       <ul><li>Everything in Pro</li><li>Pre-launch waitlist campaigns</li><li>Qualified buyer pipeline</li><li>Multi-channel reach</li><li>End-to-end lead tracking &amp; reporting</li></ul>
@@ -205,19 +240,35 @@ h1,h2,h3{font-weight:400;letter-spacing:-.01em}
 
 <section class="sec cta" id="contact"><div class="wrap">
   <div class="kicker" data-r>Ready When You Are</div>
-  <h2 data-r style="--d:120ms">Let's fill your calendar.</h2>
-  <p data-r style="--d:220ms">Begin a fourteen-day trial, or speak with Ethan directly. No pressure, no contract.</p>
+  <h2 data-r style="--d:120ms">What are you selling next?</h2>
+  <p data-r style="--d:220ms">Send Ethan the property, city and launch date. Tell him what buyers can see today.</p>
   <div class="acts" data-r style="--d:320ms">
     <a href="#pricing" class="btn gold">Start Free Trial</a>
     <a href="mailto:ethan@stratfordads.com" class="btn line">Email Ethan</a>
   </div>
 </div></section>
 
+<section class="sites" id="websites" aria-labelledby="sites-title"><div class="wrap">
+  <h2 class="kicker" id="sites-title">Our websites</h2>
+  <div class="site-links">
+    <a href="https://stratfordads.com/">
+      <img src="assets/hero-office.png" width="2048" height="1152" loading="lazy" decoding="async" alt="">
+      <span class="site-name">Stratford Advertisements <span aria-hidden="true">&uarr;</span></span>
+      <span class="site-domain">stratfordads.com</span>
+    </a>
+    <a href="https://atxprints.com/">
+      <img src="assets/atx-prints.webp" width="720" height="360" loading="lazy" decoding="async" alt="">
+      <span class="site-name">ATX Prints <span aria-hidden="true">&#8599;</span></span>
+      <span class="site-domain">atxprints.com</span>
+    </a>
+  </div>
+</div></section>
+
 <footer class="foot"><div class="wrap in">
-  <div><div class="logo">Stratford</div><p class="tag">Meta advertising for med spas, dental, cosmetic practices, and real estate.</p></div>
+  <div><div class="logo">Stratford</div><p class="tag">Facebook and Instagram advertising for luxury real estate.</p></div>
   <div class="cols">
     <div><h5>Company</h5><a href="#services">Services</a><a href="#approach">Approach</a><a href="#pricing">Pricing</a></div>
-    <div><h5>Plans</h5><a href="how/growth.html">Growth</a><a href="how/bespoke.html">Bespoke</a><a href="how/command.html">Command</a></div>
+    <div><h5>Plans</h5><a href="#growth">Growth</a><a href="#pro">Pro</a><a href="#development">Development</a></div>
     <div><h5>Legal</h5><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a></div><div><h5>Contact</h5><a href="mailto:ethan@stratfordads.com">ethan@stratfordads.com</a></div>
   </div>
 </div></footer>
